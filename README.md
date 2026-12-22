@@ -2,7 +2,9 @@
 
 ### Junior DevOps Engineer | AWS · Jenkins · Docker · Kubernetes · Terraform
 
-DevOps engineer with about a year of hands-on experience running client applications on AWS EC2, plus end-to-end projects built during AWS & DevOps training. Based in Bengaluru, available to join immediately.
+I completed a **6-month AWS & DevOps course** where I learned many new tools and built hands-on projects. My previous work experience is in marketing, and I am now starting my career in DevOps. I am eager to learn more, open to feedback, and ready for an entry-level DevOps role.
+
+**Bengaluru | Immediate joiner | Open to relocate | Onsite, hybrid or remote**
 
 ## Technical Skills
 
@@ -14,14 +16,6 @@ DevOps engineer with about a year of hands-on experience running client applicat
 | Infrastructure as Code | Terraform |
 | Monitoring | CloudWatch, Grafana |
 | OS & Scripting | Linux (Ubuntu), Bash, Python |
-
-## Work Experience
-
-**Cloud & DevOps Support, Remedo (Jan 2025 – May 2026)**
-- Deployed and maintained client applications on Linux-based AWS EC2 servers
-- Containerised applications with Docker and supported Kubernetes workloads
-- Ran Jenkins CI/CD pipelines for application deployments
-- Monitored servers using CloudWatch and Grafana
 
 ## Projects
 
@@ -62,8 +56,13 @@ A JSP application packaged as a WAR file with Maven and deployed on Apache Tomca
 - [Jenkins Pipeline Demo](https://github.com/rakesh-cloudops/jenkins-pipeline-demo): Jenkins pipeline basics with GitHub integration
 - [Jenkins CI/CD Website](https://github.com/rakesh-cloudops/jenkins-cicd-website): DevOps-themed static website (HTML, CSS, JavaScript)
 
+## Previous Experience (Marketing)
+
+- US GTM Executive, Remedo Clinitech (Jan 2025 – May 2026)
+- Growth & Marketing Manager, Yalla Insure, UAE (Jan 2022 – Aug 2024)
+
 ## Certifications & Training
-- AWS Cloud & DevOps Training, Trishana Technologies, Bangalore
+- AWS Cloud & DevOps Course (6 months), Trishana Technologies, Bengaluru (2026)
 - AWS Certified Cloud Practitioner (in progress)
 
 ## Contact
